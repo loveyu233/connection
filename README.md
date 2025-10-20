@@ -1,6 +1,7 @@
 # Go Connection Library
 
 这是一个 Go 语言的库，提供了与 `etcd` 和 `RocketMQ` 交互的便捷方法。
+常用的redis和mysql连接集成在[https://github.com/loveyu233/gb](https://github.com/loveyu233/gb)中
 
 ## 功能特性
 
